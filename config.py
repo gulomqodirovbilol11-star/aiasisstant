@@ -28,6 +28,8 @@ class Settings(BaseSettings):
     # Google Gemini AI sozlamalari
     GEMINI_API_KEY: str = ""
     GEMINI_MODEL: str = "gemini-3.8-flash"
+    MOBILE_API_TOKEN: str = ""
+    MOBILE_PORT: int = 8090
 
     # Rejalashtiruvchi sozlamalari
     DIGEST_TIME: str = "21:00"

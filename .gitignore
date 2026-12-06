@@ -55,6 +55,7 @@ storage/media/*
 # Настройки IDE и редакторов
 .vscode/
 .idea/
+.expo/
 *.sublime-project
 *.sublime-workspace
 
@@ -62,3 +63,5 @@ storage/media/*
 .DS_Store
 Thumbs.db
 Desktop.ini
+node_modules/
+
